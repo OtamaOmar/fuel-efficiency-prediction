@@ -1,0 +1,12 @@
+# Versions below are those recorded in the project notebook outputs (Python 3.12).
+pandas==3.0.3
+numpy==2.4.5
+scikit-learn==1.8.0
+matplotlib==3.10.9
+seaborn==0.13.2
+tensorflow==2.21.0
+openpyxl==3.1.5
+# Only needed for the app and the report/slide generators. Versions were not recorded.
+streamlit
+python-pptx
+reportlab
